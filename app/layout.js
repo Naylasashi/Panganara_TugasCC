@@ -19,8 +19,8 @@ export const metadata = {
     "kue kering premium",
     "hampers",
   ],
-  authors: [{ name: site.student.name }],
-  creator: site.student.name,
+  authors: [{ name: site.name }],
+  creator: site.name,
   openGraph: {
     type: "website",
     locale: "id_ID",
