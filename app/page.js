@@ -4,7 +4,7 @@ import { BrandMark, CornerOrnament, OrnamentDivider, Seal } from "@/components/b
 import { Collection } from "@/components/collection";
 import { ContactForm } from "@/components/contact-form";
 import { DatabaseNotice } from "@/components/database-notice";
-import { ArrowRight, ArrowUpRight } from "@/components/icons";
+import { ArrowRight } from "@/components/icons";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
@@ -213,31 +213,6 @@ export default async function HomePage({ searchParams }) {
             <div className="absolute -right-3 -top-7 text-burgundy md:-right-8 md:-top-9">
               <Seal className="h-24 w-24 md:h-32 md:w-32" />
             </div>
-
-            {featured && (
-              <div className="absolute -bottom-7 -left-2 w-[15rem] border border-gold/40 bg-ivory/95 p-5 backdrop-blur-sm md:-left-10 md:w-[16.5rem]">
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <p className="text-[8px] uppercase tracking-[0.26em] text-gold">
-                      Signature
-                    </p>
-                    <p className="mt-1.5 font-display text-xl leading-none text-cocoa">
-                      {featured.name}
-                    </p>
-                    <p className="mt-2 text-[10px] tracking-[0.08em] text-burgundy">
-                      {formatRupiah(featured.price)} · 250 g
-                    </p>
-                  </div>
-                  <Link
-                    href="#collection"
-                    aria-label={`Lihat ${featured.name} di koleksi`}
-                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-burgundy/25 text-burgundy transition-colors hover:border-burgundy hover:bg-burgundy hover:text-ivory"
-                  >
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </Link>
-                </div>
-              </div>
-            )}
 
             <div className="absolute -right-12 top-1/2 hidden -translate-y-1/2 rotate-90 lg:block">
               <p className="text-[8px] uppercase tracking-[0.42em] text-cocoa/35">
