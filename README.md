@@ -34,7 +34,7 @@ Tagline: **A Taste of Indonesian Heritage**
 - **Health check** `/health` yang melakukan query nyata ke database:
   - `200` + `{ status: "healthy" }` jika database terhubung.
   - `503` + `{ status: "unhealthy" }` jika database tidak terhubung.
-- **Seed otomatis 12 produk** — produk yang belum ada ditambahkan tanpa menimpa produk yang sudah diubah admin.
+- **Seed otomatis 12 produk** — dijalankan sekali, ditandai di tabel `app_meta`, tanpa menimpa produk yang sudah diubah admin.
 - **Desain responsif** dengan palet heritage: `#54242B`, `#B69A62`, `#F5F0E6`, `#34251F`, `#A65F48`, `#DCCDB9`.
 - **Aksesibilitas & keamanan dasar**: semantic HTML, focus states, security headers, validasi input, proteksi admin opsional, dan tidak ada kredensial di sisi client.
 
@@ -180,7 +180,7 @@ Index: `products_name_unique` pada `lower(name)` dan `products_category_idx` pad
 | `image_url` | `TEXT NOT NULL DEFAULT ''` | Gambar (snapshot) |
 | `created_at` | `TIMESTAMPTZ NOT NULL DEFAULT now()` | Waktu dibuat |
 
-Schema dibuat otomatis saat request pertama melalui `ensureSchema()`. Seed katalog berisi 12 produk; produk seed yang belum ada akan ditambahkan otomatis tanpa menimpa produk yang sudah diubah. Harga dan total pesanan dihitung ulang di server dari harga produk di database — client hanya mengirim ID produk dan jumlah.
+Schema dibuat otomatis saat request pertama melalui `ensureSchema()`. Seed katalog berisi 12 produk dan hanya dijalankan sekali (ditandai di `app_meta`), sehingga produk yang dihapus admin tidak muncul kembali setelah redeploy. Harga dan total pesanan dihitung ulang di server dari harga produk di database — client hanya mengirim ID produk dan jumlah.
 
 ---
 
@@ -235,7 +235,7 @@ Salin `.env.example` menjadi `.env.local`, lalu isi `DATABASE_URL` dengan pooled
 cmd /c "npm run db:check"
 ```
 
-Jika berhasil, perintah menampilkan status koneksi dan jumlah produk (awalnya 8 setelah seed).
+Jika berhasil, perintah menampilkan status koneksi dan jumlah produk (awalnya 12 setelah seed).
 
 Jalankan development server:
 
@@ -266,7 +266,7 @@ cmd /c "npm run test:smoke"
 `npm run test:smoke` menguji:
 
 1. `GET /health` → `200`.
-2. `GET /api/products` → daftar produk (seed 8).
+2. `GET /api/products` → daftar produk (seed 12).
 3. `POST /api/products` → membuat produk uji.
 4. `GET /api/products/[id]` → membaca produk uji.
 5. `PUT /api/products/[id]` → mengubah produk uji.

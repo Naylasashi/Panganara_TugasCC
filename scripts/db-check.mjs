@@ -21,7 +21,7 @@ try {
   console.log(`  database : ${meta.database}`);
   console.log(`  user     : ${meta.db_user}`);
   console.log(`  produk   : ${count.total}`);
-  console.log("  tabel    : products, inquiries, orders, order_items siap digunakan.");
+  console.log("  tabel    : products, inquiries, orders, order_items, app_meta siap digunakan.");
   process.exit(0);
 } catch (error) {
   console.error("FAIL:", error?.name || "Error", error?.code || "");
