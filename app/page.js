@@ -446,6 +446,72 @@ export default async function HomePage({ searchParams }) {
 
       <Collection products={products} activeCategory={activeCategory} />
 
+      <section
+        id="hampers"
+        className="relative overflow-hidden border-t border-burgundy/10 bg-paper py-16 md:py-20"
+      >
+        <div
+          className="pattern-kawung pointer-events-none absolute inset-0 opacity-25"
+          aria-hidden="true"
+        />
+        <div className="shell relative grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-16">
+          <Reveal className="lg:col-span-7">
+            <p className="eyebrow flex items-center gap-3 text-burgundy">
+              <span className="h-px w-8 bg-gold" aria-hidden="true" />
+              Hampers &amp; Gifting
+            </p>
+            <h2 className="mt-5 font-display text-[clamp(2.2rem,4.2vw,3.6rem)] font-light leading-[0.98] tracking-[-0.02em] text-cocoa">
+              Hadiah yang membawa{" "}
+              <span className="italic text-burgundy">cerita.</span>
+            </h2>
+            <p className="mt-5 max-w-xl text-[15px] leading-7 text-cocoa/65">
+              Rangkaian kue kering pilihan dalam kemasan yang tenang dan rapi —
+              untuk hari raya, ucapan terima kasih, atau meja pertemuan. Susun
+              hampers sesuai kebutuhan Anda, mulai dari empat kemasan.
+            </p>
+            <ul className="mt-7 grid gap-3 text-[12px] text-cocoa/60 sm:grid-cols-3">
+              {[
+                "Pilihan 4–12 kemasan",
+                "Kartu ucapan",
+                "Pengiriman terjadwal",
+              ].map((item) => (
+                <li
+                  key={item}
+                  className="flex items-center gap-2.5 border-t border-burgundy/15 pt-3"
+                >
+                  <span
+                    className="h-1.5 w-1.5 rotate-45 bg-gold"
+                    aria-hidden="true"
+                  />
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+
+          <Reveal delay={100} className="lg:col-span-4 lg:col-start-9">
+            <div className="border border-gold/35 bg-ivory p-7 text-center md:p-8">
+              <BrandMark className="mx-auto h-10 w-10 text-gold" />
+              <p className="mt-5 font-display text-2xl italic leading-snug text-burgundy">
+                “Setiap kemasan membawa cerita.”
+              </p>
+              <p className="mt-4 text-[11px] leading-6 text-cocoa/50">
+                Ceritakan jumlah, momen, dan kebutuhan pengiriman. Kami bantu
+                menyusunnya.
+              </p>
+              <Link
+                href="#contact"
+                className="btn btn-primary mt-6 w-full justify-center"
+              >
+                Konsultasi Hampers
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+
       <section id="craft" className="relative overflow-hidden border-t border-burgundy/10 bg-ivory-deep py-20 md:py-28">
         <div className="shell">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
