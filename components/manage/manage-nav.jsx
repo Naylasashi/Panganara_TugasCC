@@ -3,6 +3,7 @@ import Link from "next/link";
 const ITEMS = [
   { href: "/manage", label: "Produk" },
   { href: "/manage/orders", label: "Pesanan" },
+  { href: "/manage/hampers", label: "Hampers" },
 ];
 
 export function ManageNav({ active }) {

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Woven rattan basket with ivory linen and cookies">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="0.62" stop-color="#efe7d8"/>
+      <stop offset="1" stop-color="#d8c6ae"/>
+    </radialGradient>
+    <linearGradient id="rattan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9a878"/>
+      <stop offset="1" stop-color="#9c7a4c"/>
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="1" stop-color="#e6dcc9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6d3a4"/>
+      <stop offset="0.5" stop-color="#b69a62"/>
+      <stop offset="1" stop-color="#8e7444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="820" rx="272" ry="36" fill="#34251f" opacity="0.16"/>
+
+  <path d="M295 360c0-118 210-118 210 0" fill="none" stroke="url(#rattan)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M295 360c0-118 210-118 210 0" fill="none" stroke="#e0c79a" stroke-width="3" opacity="0.5"/>
+
+  <path d="M196 452h408l-44 330H240Z" fill="url(#rattan)"/>
+  <ellipse cx="400" cy="452" rx="204" ry="44" fill="#b8935f"/>
+  <ellipse cx="400" cy="452" rx="176" ry="34" fill="url(#ivory)"/>
+
+  <g stroke="#7d5f38" stroke-width="2.2" opacity="0.5" fill="none">
+    <path d="M196 452h408"/>
+    <path d="M214 512h372"/>
+    <path d="M226 572h348"/>
+    <path d="M236 632h328"/>
+    <path d="M245 692h310"/>
+    <path d="M252 752h296"/>
+    <path d="M250 452 260 782M320 452l6 330M400 452v330M480 452l-6 330M550 452l-10 330"/>
+  </g>
+  <path d="M196 452h408l-44 330H240Z" fill="none" stroke="#8e7444" stroke-width="2" opacity="0.6"/>
+
+  <g fill="#a65f48">
+    <circle cx="330" cy="446" r="27"/>
+    <circle cx="400" cy="438" r="27"/>
+    <circle cx="470" cy="446" r="27"/>
+  </g>
+  <g fill="#d4bd8b">
+    <circle cx="330" cy="446" r="11"/>
+    <circle cx="400" cy="438" r="11"/>
+    <circle cx="470" cy="446" r="11"/>
+  </g>
+
+  <path d="M196 452c40 26 120 40 204 40s164-14 204-40" fill="none" stroke="url(#gold)" stroke-width="6" opacity="0.75"/>
+  <path d="M320 612c26-30 134-30 160 0 14 16 6 44-22 48-34 5-82 5-116 0-28-4-36-32-22-48Z" fill="url(#ivory)" opacity="0.55"/>
+</svg>

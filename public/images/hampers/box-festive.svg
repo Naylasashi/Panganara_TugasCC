@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Festive hampers box with gold ribbon and dried decorations">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="0.62" stop-color="#efe7d8"/>
+      <stop offset="1" stop-color="#d8c6ae"/>
+    </radialGradient>
+    <linearGradient id="burg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a3a3a"/>
+      <stop offset="1" stop-color="#4e1f26"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6d3a4"/>
+      <stop offset="0.5" stop-color="#b69a62"/>
+      <stop offset="1" stop-color="#8e7444"/>
+    </linearGradient>
+    <linearGradient id="terra" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c07a5e"/>
+      <stop offset="1" stop-color="#8a4636"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="818" rx="266" ry="36" fill="#34251f" opacity="0.16"/>
+
+  <rect x="262" y="300" width="276" height="500" rx="5" fill="url(#burg)"/>
+  <rect x="262" y="300" width="276" height="500" rx="5" fill="none" stroke="url(#gold)" stroke-width="2.2" opacity="0.8"/>
+  <rect x="280" y="322" width="240" height="456" rx="3" fill="none" stroke="#e6d3a4" stroke-width="1.1" opacity="0.3"/>
+
+  <rect x="378" y="300" width="44" height="500" fill="url(#gold)"/>
+  <rect x="262" y="560" width="276" height="40" fill="url(#gold)" opacity="0.9"/>
+
+  <g fill="url(#gold)">
+    <path d="M400 306c-42-70-118-78-132-30-10 34 34 56 68 46 26-8 44-22 64-12Z"/>
+    <path d="M400 306c42-70 118-78 132-30 10 34-34 56-68 46-26-8-44-22-64-12Z"/>
+    <path d="M386 318c-54 6-88 50-58 74 24 19 62-8 64-38 1-16-2-30-6-36Z" opacity="0.85"/>
+    <path d="M414 318c54 6 88 50 58 74-24 19-62-8-64-38-1-16 2-30 6-36Z" opacity="0.85"/>
+  </g>
+  <circle cx="400" cy="302" r="16" fill="#8e7444"/>
+  <circle cx="400" cy="302" r="10" fill="url(#gold)"/>
+
+  <g>
+    <circle cx="286" cy="700" r="34" fill="url(#terra)"/>
+    <path d="M286 666a34 34 0 0 1 0 68" fill="none" stroke="#e6d3a4" stroke-width="2" opacity="0.6"/>
+    <g stroke="#f1e3c4" stroke-width="2.2" opacity="0.75">
+      <path d="M286 666v68M252 700h68M262 676l48 48M310 676l-48 48"/>
+    </g>
+  </g>
+  <g fill="#5a3a22">
+    <rect x="500" y="672" width="14" height="58" rx="6" transform="rotate(18 507 701)"/>
+    <rect x="524" y="660" width="14" height="58" rx="6" transform="rotate(30 531 689)"/>
+  </g>
+  <path d="M494 690c20-10 42-10 60 6" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.8"/>
+
+  <path d="M400 780v-34" stroke="#8e7444" stroke-width="3"/>
+  <path d="M400 784l-14-14h28Z" fill="url(#gold)"/>
+</svg>

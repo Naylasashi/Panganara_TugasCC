@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Classic round cookie tin in burgundy with gold rim">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#fbf7ee"/>
+      <stop offset="0.62" stop-color="#efe7d8"/>
+      <stop offset="1" stop-color="#d8c6ae"/>
+    </radialGradient>
+    <linearGradient id="burg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3d181e"/>
+      <stop offset="0.4" stop-color="#6b3038"/>
+      <stop offset="0.72" stop-color="#54242b"/>
+      <stop offset="1" stop-color="#331519"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6d3a4"/>
+      <stop offset="0.5" stop-color="#b69a62"/>
+      <stop offset="1" stop-color="#8e7444"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="812" rx="246" ry="34" fill="#34251f" opacity="0.16"/>
+
+  <path d="M228 470v262c0 40 77 62 172 62s172-22 172-62V470Z" fill="url(#burg)"/>
+  <ellipse cx="400" cy="732" rx="172" ry="40" fill="#331519"/>
+  <ellipse cx="400" cy="470" rx="172" ry="42" fill="url(#burg)"/>
+  <ellipse cx="400" cy="470" rx="172" ry="42" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.8"/>
+
+  <path d="M228 560c0 24 77 40 172 40s172-16 172-40" fill="none" stroke="url(#gold)" stroke-width="4" opacity="0.7"/>
+  <path d="M228 660c0 24 77 40 172 40s172-16 172-40" fill="none" stroke="url(#gold)" stroke-width="4" opacity="0.7"/>
+  <rect x="228" y="470" width="344" height="262" fill="none" stroke="url(#gold)" stroke-width="1.4" opacity="0.25"/>
+
+  <ellipse cx="400" cy="392" rx="186" ry="46" fill="url(#gold)"/>
+  <ellipse cx="400" cy="384" rx="178" ry="42" fill="url(#burg)"/>
+  <ellipse cx="400" cy="384" rx="178" ry="42" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.85"/>
+  <g fill="none" stroke="#d4bd8b" stroke-width="1.4" opacity="0.55">
+    <ellipse cx="400" cy="384" rx="22" ry="32"/>
+    <ellipse cx="400" cy="384" rx="32" ry="22"/>
+    <circle cx="400" cy="384" r="5"/>
+  </g>
+  <ellipse cx="400" cy="368" rx="120" ry="16" fill="#ffffff" opacity="0.06"/>
+
+  <g fill="#a65f48">
+    <circle cx="330" cy="566" r="17"/>
+    <circle cx="400" cy="560" r="17"/>
+    <circle cx="470" cy="566" r="17"/>
+  </g>
+  <g fill="#d4bd8b">
+    <circle cx="330" cy="566" r="7"/>
+    <circle cx="400" cy="560" r="7"/>
+    <circle cx="470" cy="566" r="7"/>
+  </g>
+</svg>
