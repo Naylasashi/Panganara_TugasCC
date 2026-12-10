@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# file panduan agent (dibuat otomatis oleh Next.js)
+AGENTS.md
